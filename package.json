@@ -1,0 +1,18 @@
+{
+  "name": "stograstore-community",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StograStore community website and lightweight Node.js backend",
+  "scripts": {
+    "start": "node server.js",
+    "admin:setup": "node scripts/setup-admin.js",
+    "discord:setup": "node scripts/setup-discord.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

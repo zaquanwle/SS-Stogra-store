@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Profil komunitas StograStore yang terhubung dengan akun Discord Anda.">
+  <title>Profil | StograStore</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="utility-page">
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-hidden="false">
+    <div class="page-loader-content"><span class="page-loader-spinner" aria-hidden="true"></span><strong>STOGRA<span>STORE</span></strong><small>MEMERIKSA PROFIL</small></div>
+  </div>
+  <header class="utility-header">
+    <a class="brand" href="/" aria-label="StograStore beranda">
+      <span class="brand-wordmark">STOGRA<span>STORE</span><small>COMMUNITY PROFILE</small></span>
+    </a>
+    <a class="utility-link" href="/">KEMBALI KE SITUS <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="utility-main profile-main">
+    <div class="eyebrow"><span></span> STOGRASTORE / YOUR PROFILE</div>
+    <h1 class="utility-title">YOUR <em>PROFILE.</em></h1>
+    <p class="utility-lead">Hubungkan Discord untuk melihat identitas komunitas dan mengatur bio profil StograStore.</p>
+
+    <section class="utility-panel profile-login-panel" id="profileLoginPanel">
+      <span class="card-index">DISCORD IDENTITY</span>
+      <h2>Masuk untuk membuka profil</h2>
+      <p>Website hanya meminta identitas dasar Discord. Email dan sandi Discord tidak pernah diminta oleh StograStore.</p>
+      <button class="button button-red" id="profileDiscordLogin" type="button">LOGIN DENGAN DISCORD <span aria-hidden="true">↗</span></button>
+      <p class="form-message" id="profileLoginMessage" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="profile-dashboard" id="profileDashboard" hidden>
+      <article class="utility-panel profile-identity">
+        <div class="profile-avatar-wrap">
+          <span class="profile-avatar-fallback" id="profileAvatarFallback" aria-hidden="true">S</span>
+          <img class="profile-avatar" id="profileAvatar" alt="Foto profil Discord" hidden>
+        </div>
+        <div class="profile-identity-copy">
+          <span class="card-index">DISCORD ACCOUNT</span>
+          <h2 id="profileUsername"></h2>
+          <p>ID Discord <span id="profileDiscordId"></span></p>
+        </div>
+        <button class="button button-outline profile-switch-button" id="profileLogout" type="button">KELUAR / GANTI AKUN</button>
+      </article>
+
+      <section class="utility-panel profile-bio-panel">
+        <span class="card-index">STOGRASTORE PROFILE</span>
+        <h2>Bio profil</h2>
+        <p>Bio ini khusus untuk profil StograStore dan dapat Anda ubah kapan saja. Bio Discord asli tidak disediakan oleh izin Login Discord yang digunakan.</p>
+        <form class="stack-form" id="profileBioForm">
+          <label>Bio Anda<textarea id="profileBio" name="bio" rows="5" maxlength="280" placeholder="Ceritakan sedikit tentang diri atau minat komunitas Anda."></textarea></label>
+          <div class="profile-form-actions">
+            <span class="profile-character-count" id="profileCharacterCount">0 / 280</span>
+            <button class="button button-red" type="submit">SIMPAN BIO</button>
+          </div>
+          <p class="form-message" id="profileMessage" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer utility-footer">
+    <a class="footer-brand" href="/">STOGRA<span>STORE</span></a>
+    <a href="bantuan.html">PUSAT BANTUAN</a>
+    <a href="discord.html">DISCORD &amp; KEAMANAN</a>
+    <span>© <span id="copyrightYear">2027</span> STOGRASTORE</span>
+  </footer>
+  <script src="js/loading.js" defer></script>
+  <script src="js/profile.js" defer></script>
+</body>
+</html>

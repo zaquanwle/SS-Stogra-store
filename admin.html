@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Panel admin StograStore untuk mengelola konten komunitas.">
+  <title>Admin | StograStore</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="utility-page">
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-hidden="false">
+    <div class="page-loader-content"><span class="page-loader-spinner" aria-hidden="true"></span><strong>STOGRA<span>STORE</span></strong><small>MENYIAPKAN WEBSITE</small></div>
+  </div>
+  <header class="utility-header">
+    <a class="brand" href="/" aria-label="StograStore beranda">
+      <span class="brand-wordmark">STOGRA<span>STORE</span><small>ADMIN CONSOLE</small></span>
+    </a>
+    <a class="utility-link" href="/">KEMBALI KE SITUS <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="utility-main admin-main">
+    <div class="eyebrow"><span></span> STOGRASTORE / ADMIN</div>
+    <h1 class="utility-title">CONTENT <em>CONTROL.</em></h1>
+    <p class="utility-lead">Perbarui deskripsi dan tautan komunitas dari panel ini. Perubahan tersimpan di server.</p>
+
+    <section class="utility-panel admin-login" id="adminLoginPanel">
+      <h2>LOGIN ADMIN</h2>
+      <p>Masuk dengan nama akun dan sandi. Kode sekali pakai akan dikirim oleh bot ke DM Discord yang terhubung dengan akun.</p>
+      <form id="adminLoginForm" class="stack-form">
+        <label>Nama akun Anda<input name="username" autocomplete="username" required maxlength="40" autocapitalize="none" spellcheck="false"></label>
+        <label>Sandi<input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="button button-red" type="submit">MASUK KE PANEL</button>
+      </form>
+      <p class="form-message" id="loginMessage" role="status" aria-live="polite"></p>
+      <form id="adminLoginVerificationForm" class="stack-form admin-account-form" hidden>
+        <p id="loginVerificationHint"></p>
+        <label>Kode dari DM Discord<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required></label>
+        <button class="button button-red" type="submit">VERIFIKASI &amp; MASUK</button>
+        <button class="button button-outline" id="cancelLoginVerification" type="button">BATALKAN LOGIN</button>
+      </form>
+      <p class="setup-hint">Belum memiliki akses? Silakan hubungi pengelola StograStore untuk bantuan.</p>
+    </section>
+
+    <section id="adminDashboard" hidden>
+      <div class="admin-toolbar">
+        <p id="adminWelcome" class="admin-welcome"></p>
+        <button class="button button-outline" id="adminLogout" type="button">KELUAR</button>
+      </div>
+      <section class="health-panel admin-health-panel" aria-live="polite">
+        <span class="health-indicator" id="adminHealthIndicator"></span>
+        <div><strong id="adminHealthTitle">Memeriksa status layanan…</strong><p id="adminHealthMessage">Status koneksi server akan ditampilkan di sini.</p></div>
+        <button class="button button-outline" id="refreshHealth" type="button">PERIKSA STATUS</button>
+      </section>
+      <section class="utility-panel admin-system-panel">
+        <div class="utility-panel-heading">
+          <div><span class="card-index">SITE ACCESS CONTROL</span><h2>Mode darurat</h2></div>
+          <button class="button button-outline" id="toggleMaintenance" type="button">MEMERIKSA STATUS…</button>
+        </div>
+        <p id="maintenanceMessage">Jika diaktifkan, pengunjung hanya dapat membuka status, pusat bantuan, dan laporan. Panel admin tetap dapat digunakan.</p>
+      </section>
+      <section class="utility-panel admin-discord-panel">
+        <div class="utility-panel-heading">
+          <div><span class="card-index">STOGRASTORE COMMUNITY</span><h2>Koneksi Discord</h2></div>
+          <span class="discord-connection-state" id="discordConnectionState">MEMERIKSA…</span>
+        </div>
+        <p id="discordConnectionMessage">Memeriksa widget komunitas dan konfigurasi login Discord.</p>
+        <div class="admin-inline-actions">
+          <a class="button button-outline" id="discordInviteLink" href="https://discord.gg/S9HUCpU5T6" target="_blank" rel="noopener noreferrer">BUKA SERVER DISCORD <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" id="discordOAuthLink" href="/auth/discord">HUBUNGKAN IDENTITAS DISCORD <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <section class="utility-panel active-discord-users-panel">
+        <div class="utility-panel-heading"><div><span class="card-index">DISCORD WEBSITE SESSIONS</span><h2>Pengguna Discord yang masuk</h2></div><button class="button button-outline" id="refreshDiscordUsers" type="button">PERIKSA LAGI</button></div>
+        <p>Daftar ini hanya menampilkan sesi Login Discord website yang belum kedaluwarsa. Tidak menampilkan sandi, email, token, atau kode verifikasi.</p>
+        <div id="activeDiscordUsersList" class="reports-list"><p>Memuat sesi login…</p></div>
+      </section>
+      <section class="utility-panel security-events-panel" id="securityEventsPanel">
+        <div class="utility-panel-heading"><div><span class="card-index">SERVER SECURITY MONITOR</span><h2 id="securityMonitorState">Memantau aktivitas...</h2></div><div class="admin-inline-actions"><button class="button button-outline" id="exportSecurityEvents" type="button">EKSPOR LOG</button><button class="button button-outline" id="refreshSecurityEvents" type="button">PERIKSA LAGI</button></div></div>
+        <p class="security-disclaimer">Pemantauan mencatat percobaan login gagal, permintaan mencurigakan, dan pembatasan akses. Ini bukan jaminan anti-DDoS atau pemindai perangkat.</p>
+        <div id="securityEventsList" class="reports-list"><p>Memuat aktivitas…</p></div>
+      </section>
+      <form id="contentForm" class="utility-panel stack-form">
+        <div class="utility-panel-heading">
+          <div><span class="card-index">PUBLIC WEBSITE</span><h2>Konten situs</h2></div>
+          <button class="button button-red" type="submit">SIMPAN PERUBAHAN</button>
+        </div>
+        <label>Deskripsi beranda<textarea name="heroDescription" rows="3" maxlength="300" required></textarea></label>
+        <label>Judul tentang kami<input name="aboutTitle" maxlength="100" required></label>
+        <label>Deskripsi tentang kami<textarea name="aboutDescription" rows="4" maxlength="500" required></textarea></label>
+        <div class="admin-subheading"><span class="card-index">COLLABORATION PAGE</span><h3>Kolaborasi</h3></div>
+        <label>Nama kolaborasi<input name="collaborationName" maxlength="100" required></label>
+        <label>Deskripsi kolaborasi<textarea name="collaborationDescription" rows="3" maxlength="500" required></textarea></label>
+        <div class="admin-subheading"><span class="card-index">08 TOPIK FORUM</span><h3>Kategori</h3></div>
+        <div id="categoryEditor" class="category-editor"></div>
+        <div class="admin-subheading"><span class="card-index">COMMUNITY LINKS</span><h3>Tautan sosial</h3></div>
+        <label>Undangan Discord<input name="discord" type="url" placeholder="https://discord.gg/..." required></label>
+        <label>TikTok<input name="tiktok" type="url" placeholder="https://www.tiktok.com/@akun"></label>
+        <label>Grup Roblox<input name="roblox" type="url" placeholder="https://www.roblox.com/groups/..."></label>
+        <p class="form-message" id="saveMessage" role="status" aria-live="polite"></p>
+      </form>
+
+      <section class="utility-panel reports-panel">
+        <div class="utility-panel-heading"><div><span class="card-index">COMMUNITY SUPPORT</span><h2>Laporan kendala</h2></div><div class="admin-inline-actions"><button class="button button-outline" id="exportReports" type="button">EKSPOR LAPORAN</button><button class="button button-outline" id="refreshReports" type="button">MUAT ULANG</button></div></div>
+        <div class="report-filters">
+          <label>Status
+            <select id="reportStatusFilter">
+              <option value="all">Semua status</option>
+              <option value="baru">Baru</option>
+              <option value="ditangani">Ditangani</option>
+              <option value="ditutup">Ditutup</option>
+            </select>
+          </label>
+          <label>Kategori
+            <select id="reportCategoryFilter">
+              <option value="all">Semua kategori</option>
+              <option value="website-down">Website tidak menyala</option>
+              <option value="broken-code">Kode / tampilan rusak</option>
+              <option value="other">Kendala lainnya</option>
+            </select>
+          </label>
+        </div>
+        <div id="reportsList" class="reports-list"><p>Memuat laporan…</p></div>
+      </section>
+
+      <section class="utility-panel admin-accounts-panel">
+        <div class="utility-panel-heading"><div><span class="card-index">ADMIN ACCESS</span><h2>Kelola akun admin</h2></div></div>
+        <p>Nama akun dan sandi ditentukan di sini. Setiap akun dihubungkan ke Discord ID; bot mengirim kode verifikasi saat akun dibuat dan setiap kali login.</p>
+        <form id="adminAccountForm" class="stack-form admin-account-form">
+          <label>Nama akun Anda<input name="username" autocomplete="off" minlength="3" maxlength="40" pattern="[A-Za-z0-9._-]{3,40}" required></label>
+          <label>Sandi akun Anda<input name="password" type="password" autocomplete="new-password" minlength="14" maxlength="256" required></label>
+          <label>ID akun Discord<input name="discordUserId" inputmode="numeric" pattern="[0-9]{17,20}" minlength="17" maxlength="20" placeholder="Contoh: 123456789012345678" required></label>
+          <button class="button button-red" type="submit">KIRIM KODE &amp; LANJUTKAN</button>
+          <p class="form-message" id="accountMessage" role="status" aria-live="polite"></p>
+        </form>
+        <form id="adminAccountVerificationForm" class="stack-form admin-account-form" hidden>
+          <p id="accountVerificationHint"></p>
+          <label>Kode dari DM Discord<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required></label>
+          <button class="button button-red" type="submit">VERIFIKASI &amp; BUAT AKUN</button>
+          <button class="button button-outline" id="cancelAccountVerification" type="button">BATALKAN</button>
+        </form>
+        <div id="accountsList" class="reports-list"><p>Memuat akun admin…</p></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer utility-footer">
+    <a class="footer-brand" href="/">STOGRA<span>STORE</span></a>
+    <a href="bantuan.html">PUSAT BANTUAN</a>
+    <a href="discord.html">DISCORD &amp; KEAMANAN</a>
+    <span>© <span id="copyrightYear">2027</span> STOGRASTORE</span>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <a class="security-pill" data-security-status href="#securityEventsPanel" aria-live="polite"><span></span> SYSTEM MONITOR <b>ACTIVE</b></a>
+  <script src="js/loading.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</body>
+</html>

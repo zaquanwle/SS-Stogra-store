@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Kumpulan kolaborasi resmi StograStore.">
+  <title>Kolaborasi | StograStore</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-hidden="false">
+    <div class="page-loader-content"><span class="page-loader-spinner" aria-hidden="true"></span><strong>STOGRA<span>STORE</span></strong><small>MENYIAPKAN WEBSITE</small></div>
+  </div>
+  <div class="announcement">
+    <span class="announcement-pulse" aria-hidden="true"></span>
+    <span>STOGRASTORE COMMUNITY</span><span class="announcement-divider">/</span>
+    <span>KUMPULAN KOLABORASI</span>
+    <a href="index.html#produk">FORUM PRODUK <span aria-hidden="true">→</span></a>
+  </div>
+
+  <header class="site-header">
+    <div class="header-main">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="brand" href="index.html#beranda" aria-label="StograStore beranda">
+        <img class="brand-symbol" data-discord-icon alt="">
+        <span class="brand-wordmark">STOGRA<span>STORE</span><small>ROBLOX ASSET COMMUNITY</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <a href="index.html#beranda">Beranda</a>
+        <a href="index.html#tentang">Tentang Kami</a>
+        <a href="index.html#produk">Produk</a>
+        <a href="index.html#sosmed">Sosial Media</a>
+        <a href="bantuan.html">Pusat Bantuan</a>
+        <a href="discord.html">Discord &amp; Keamanan</a>
+      </nav>
+      <div class="header-actions">
+        <a class="collab-link" href="kolaborasi.html" aria-current="page">KOLABORASI <span aria-hidden="true">↗</span></a>
+        <a class="collab-link profile-link" id="profileLink" href="profil.html" hidden>PROFIL <span aria-hidden="true">↗</span></a>
+        <button class="discord-login" id="discordLogin" type="button">LOGIN DISCORD <span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="collab-hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="collab-hero-inner">
+        <div class="eyebrow"><span></span> STOGRASTORE / PARTNERS</div>
+        <h1>BUILT<br><em>TOGETHER.</em></h1>
+        <p>Halaman ini menampilkan hubungan kolaborasi resmi yang menjadi bagian dari perjalanan dan karya StograStore.</p>
+      </div>
+    </section>
+
+    <section class="collab-content section-wrap">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span></span> KOLEKSI KOLABORASI</div><h2>COMMUNITY <em>PARTNERS.</em></h2></div>
+        <p>Kami hanya menampilkan kerja sama yang memang disebutkan sebagai kolaborasi StograStore.</p>
+      </div>
+      <article class="collab-feature">
+        <div class="collab-art" aria-hidden="true">
+          <span class="collab-art-mark">STOGRA <span>×</span> COMMUNITY</span>
+        </div>
+        <div class="collab-detail">
+          <span class="collab-status">KOLABORASI RESMI STOGRASTORE</span>
+          <h2 data-content-field="collaborationName">Abdi Negara Simulator</h2>
+          <p data-content-field="collaborationDescription">Kolaborasi StograStore bersama Abdi Negara Simulator, termasuk pengembangan dan pembahasan seragam khusus untuk kebutuhan komunitas roleplay.</p>
+          <div class="collab-tags">
+            <span>KOLEKSI SERAGAM</span>
+            <span>ROLEPLAY</span>
+            <span>ROBLOX COMMUNITY</span>
+          </div>
+          <div class="collab-note">Kerja sama ini ditampilkan sebagai <strong>kolaborasi StograStore</strong>, bukan sebagai store terpisah.</div>
+        </div>
+      </article>
+      <a class="button button-outline collab-back" href="index.html#tentang">← KEMBALI KE STOGRASTORE</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html#beranda">STOGRA<span>STORE</span></a>
+    <a href="bantuan.html">PUSAT BANTUAN</a>
+    <a href="admin.html">ADMIN</a>
+    <span>ROBLOX ASSET COMMUNITY</span>
+    <span>&copy; <span id="copyrightYear">2027</span> STOGRASTORE</span>
+  </footer>
+
+  <div class="modal-backdrop" id="loginModal" hidden>
+    <section class="product-modal login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal-close" type="button" data-close-login aria-label="Tutup">&times;</button>
+      <span class="modal-kicker">DISCORD OAUTH2</span>
+      <h2 id="loginTitle">LOGIN DISCORD</h2>
+      <p>Login Discord belum disiapkan. Admin perlu mengatur Client ID, Client Secret, dan Redirect URI di file .env pada server.</p>
+      <button class="button button-red" type="button" data-close-login>MENGERTI</button>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <a class="security-pill" data-security-status href="bantuan.html" aria-live="polite"><span></span> SYSTEM MONITOR <b>ACTIVE</b></a>
+  <script src="js/loading.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

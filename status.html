@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Status Sistem | StograStore</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="utility-page status-page">
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-hidden="false">
+    <div class="page-loader-content"><span class="page-loader-spinner" aria-hidden="true"></span><strong>STOGRA<span>STORE</span></strong><small>MENYIAPKAN WEBSITE</small></div>
+  </div>
+  <main class="status-card">
+    <div class="status-mark" aria-hidden="true">!</div>
+    <div class="eyebrow"><span></span> STOGRASTORE / SYSTEM NOTICE</div>
+    <h1 class="utility-title">SYSTEM <em>NOTICE.</em></h1>
+    <p class="utility-lead" id="errorMessage">{{STATUS_MESSAGE}}</p>
+    <div class="health-panel">
+      <span class="health-indicator health-warning"></span>
+      <div><strong id="statusTitle">Pemeriksaan bantuan tersedia</strong><p id="statusDetail">Bot bantuan website dapat memeriksa koneksi layanan, tetapi tidak dapat memindai perangkat Anda atau menjamin semua ancaman terdeteksi.</p></div>
+    </div>
+    <div class="status-actions">
+      <a class="button button-red" href="bantuan.html">BUKA PUSAT BANTUAN</a>
+      <a class="button button-outline" href="admin.html">PANEL ADMIN</a>
+      <a class="button button-outline" href="discord.html">DISCORD &amp; KEAMANAN</a>
+      <a class="button button-outline" href="/">COBA KEMBALI KE WEBSITE</a>
+    </div>
+  </main>
+  <script src="js/loading.js" defer></script>
+  <script src="js/status.js" defer></script>
+</body>
+</html>

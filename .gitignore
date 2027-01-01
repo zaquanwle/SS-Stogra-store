@@ -1,0 +1,9 @@
+/node_modules/
+npm-debug.log*
+.env
+.env.*
+!.env.example
+/data/admin-accounts.json
+/data/support-reports.json
+/data/security-events.json
+/data/system-state.json

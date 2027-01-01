@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="StograStore — forum komunitas dan aset Roblox Studio.">
+  <title>StograStore | Komunitas & Forum Produk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-hidden="false">
+    <div class="page-loader-content"><span class="page-loader-spinner" aria-hidden="true"></span><strong>STOGRA<span>STORE</span></strong><small>MENYIAPKAN WEBSITE</small></div>
+  </div>
+  <div class="announcement">
+    <span class="announcement-pulse" aria-hidden="true"></span>
+    <span>STOGRASTORE COMMUNITY</span><span class="announcement-divider">/</span>
+    <span>FORUM ASET &amp; KOLABORASI</span>
+    <a href="#produk">LIHAT FORUM <span aria-hidden="true">→</span></a>
+  </div>
+
+  <header class="site-header">
+    <div class="header-main">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="brand" href="#beranda" aria-label="StograStore beranda">
+        <img class="brand-symbol" data-discord-icon alt="">
+        <span class="brand-wordmark">STOGRA<span>STORE</span><small>ROBLOX ASSET COMMUNITY</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#produk">Produk</a>
+        <a href="#sosmed">Sosial Media</a>
+        <a href="bantuan.html">Pusat Bantuan</a>
+        <a href="discord.html">Discord &amp; Keamanan</a>
+      </nav>
+      <div class="header-actions">
+        <a class="collab-link" href="kolaborasi.html">KOLABORASI <span aria-hidden="true">↗</span></a>
+        <a class="collab-link profile-link" id="profileLink" href="profil.html" hidden>PROFIL <span aria-hidden="true">↗</span></a>
+        <button class="discord-login" id="discordLogin" type="button">LOGIN DISCORD <span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> ROBLOX ASSET &amp; COMMUNITY FORUM</div>
+          <h1>BUILD YOUR<br><em>ROLEPLAY.</em></h1>
+          <p class="hero-description" data-content-field="heroDescription">Ruang komunitas untuk mengenal aset StograStore, berbagi ide, dan menemukan kolaborasi di dunia Roblox.</p>
+          <div class="hero-actions">
+            <a class="button button-red" href="#produk">JELAJAHI FORUM <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="#" data-social-key="discord">GABUNG DISCORD <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta"><span class="live-dot"></span> KOMUNITAS STOGRASTORE <i></i> Roblox Studio · Roleplay · Kreator</div>
+        </div>
+        <div class="hero-art">
+          <img class="hero-banner" src="" data-discord-banner alt="Banner komunitas Discord StograStore">
+          <div class="banner-shade" aria-hidden="true"></div>
+          <div class="art-label"><span>STOGRASTORE COMMUNITY</span><b>OFFICIAL SERVER</b></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>01 — STOGRA COMMUNITY</span><span>BUILT FOR YOUR WORLD <b>↓</b></span></div>
+    </section>
+
+    <section class="about-section section-wrap" id="tentang">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span></span> WHAT IS STOGRASTORE?</div><h2>ASSET HUB FOR<br><em>YOUR COMMUNITY.</em></h2></div>
+        <p>StograStore menyediakan sumber daya dan ruang diskusi untuk kreator serta komunitas Roblox.</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card about-main-card">
+          <span class="card-index">ABOUT / STOGRA</span>
+          <h3 data-content-field="aboutTitle">Ruang untuk ide dan aset Roblox.</h3>
+          <p data-content-field="aboutDescription">StograStore berfokus pada aset Roblox Studio seperti map, system, model, seragam, kendaraan, dan GFX. Komunitas ini menjadi tempat berbagi informasi, ide, karya, serta perkembangan proyek.</p>
+          <a class="text-action" href="#produk">JELAJAHI FORUM PRODUK <span>→</span></a>
+        </article>
+        <article class="about-card about-collab-card">
+          <span class="card-index">KOLABORASI RESMI</span>
+          <h3>Kolaborasi adalah bagian dari perjalanan Stogra.</h3>
+          <p>Kenali karya dan hubungan komunitas yang berjalan bersama StograStore.</p>
+          <a class="text-action" href="kolaborasi.html">LIHAT KUMPULAN KOLABORASI <span>↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="products-section section-wrap" id="produk">
+      <div class="section-heading product-heading">
+        <div><div class="eyebrow"><span></span> FORUM PRODUK</div><h2>TOPIK <em>STOGRA.</em></h2></div>
+        <p>Delapan kategori diskusi untuk menjelajahi aset, karya, dan layanan komunitas.</p>
+      </div>
+      <div class="catalog-toolbar">
+        <label class="catalog-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 4.5 4.5"></path></svg>
+          <input id="productSearch" type="search" placeholder="Cari kategori forum..." aria-label="Cari kategori forum">
+          <kbd>/</kbd>
+        </label>
+        <span class="result-count" id="resultCount">08 KATEGORI</span>
+      </div>
+      <div class="forum-grid" id="productGrid">
+        <article class="forum-card" data-category-index="0" data-name="maps-product map roleplay club pemerintahan">
+          <div class="forum-card-top"><span>01</span><span>WORLD BUILDING</span></div>
+          <div class="forum-glyph glyph-map" aria-hidden="true">⌖</div>
+          <h3 data-category-name>maps-product</h3>
+          <p data-category-description>Diskusi map roleplay, area club, dan lingkungan pemerintahan.</p>
+          <span class="forum-card-foot" data-category-footer>MAPS / ENVIRONMENT</span>
+        </article>
+        <article class="forum-card" data-category-index="1" data-name="system-product system overhead jjs hjs gjs">
+          <div class="forum-card-top"><span>02</span><span>TOOLS &amp; GUI</span></div>
+          <div class="forum-glyph glyph-system" aria-hidden="true">&lt;/&gt;</div>
+          <h3 data-category-name>system-product</h3>
+          <p data-category-description>Topik system overhead, JJS, HJS, GJS, dan fitur pendukung server.</p>
+          <span class="forum-card-foot" data-category-footer>SYSTEMS / SCRIPTING</span>
+        </article>
+        <article class="forum-card" data-category-index="2" data-name="model-product model 3d props asset">
+          <div class="forum-card-top"><span>03</span><span>3D ASSETS</span></div>
+          <div class="forum-glyph glyph-model" aria-hidden="true">◈</div>
+          <h3 data-category-name>model-product</h3>
+          <p data-category-description>Ruang diskusi model 3D dan objek pendukung pengalaman Roblox.</p>
+          <span class="forum-card-foot" data-category-footer>MODEL / PROPS</span>
+        </article>
+        <article class="forum-card" data-category-index="3" data-name="uniforms seragam tni polri">
+          <div class="forum-card-top"><span>04</span><span>APPAREL</span></div>
+          <div class="forum-glyph glyph-uniform" aria-hidden="true">✳</div>
+          <h3 data-category-name>uniforms</h3>
+          <p data-category-description>Diskusi seragam TNI-POLRI dan karya seragam dari kolaborasi komunitas.</p>
+          <span class="forum-card-foot" data-category-footer>UNIFORMS / COMMUNITY</span>
+        </article>
+        <article class="forum-card" data-category-index="4" data-name="vehicle kendaraan car tank mobil">
+          <div class="forum-card-top"><span>05</span><span>VEHICLES</span></div>
+          <div class="forum-glyph glyph-vehicle" aria-hidden="true">▰</div>
+          <h3 data-category-name>vehicle</h3>
+          <p data-category-description>Topik kendaraan Roblox, termasuk car dan tank untuk kebutuhan roleplay.</p>
+          <span class="forum-card-foot" data-category-footer>CAR / TANK</span>
+        </article>
+        <article class="forum-card" data-category-index="5" data-name="discord-product discord server komunitas">
+          <div class="forum-card-top"><span>06</span><span>COMMUNITY SPACE</span></div>
+          <div class="forum-glyph glyph-discord" aria-hidden="true">D</div>
+          <h3 data-category-name>discord-product</h3>
+          <p data-category-description>Diskusi aset, struktur server, dan kebutuhan komunitas Discord.</p>
+          <span class="forum-card-foot" data-category-footer>DISCORD / COMMUNITY</span>
+        </article>
+        <article class="forum-card" data-category-index="6" data-name="jasa-dev-komunitas jasa developer komunitas">
+          <div class="forum-card-top"><span>07</span><span>DEVELOPMENT</span></div>
+          <div class="forum-glyph glyph-dev" aria-hidden="true">⌘</div>
+          <h3 data-category-name>jasa-dev-komunitas</h3>
+          <p data-category-description>Ruang informasi pengembangan teknis dan dukungan komunitas.</p>
+          <span class="forum-card-foot" data-category-footer>DEV / COMMUNITY</span>
+        </article>
+        <article class="forum-card" data-category-index="7" data-name="gfx design visual thumbnail banner">
+          <div class="forum-card-top"><span>08</span><span>VISUALS</span></div>
+          <div class="forum-glyph glyph-gfx" aria-hidden="true">GFX</div>
+          <h3 data-category-name>gfx</h3>
+          <p data-category-description>Inspirasi dan diskusi visual, thumbnail, banner, serta render.</p>
+          <span class="forum-card-foot" data-category-footer>GFX / DESIGN</span>
+        </article>
+        <p class="empty-state" id="emptyState" hidden>Kategori tidak ditemukan. Coba kata kunci lain.</p>
+      </div>
+    </section>
+
+    <section class="social-section section-wrap" id="sosmed">
+      <div class="community-heading">
+        <div><div class="eyebrow"><span></span> SOSIAL MEDIA &amp; KOMUNITAS</div><h2>STAY IN<br><em>THE LOOP.</em></h2></div>
+        <p>Ikuti kanal resmi StograStore untuk kabar komunitas, karya terbaru, dan informasi forum.</p>
+      </div>
+      <div class="social-grid">
+        <a class="social-card" href="#" data-social-key="discord" data-social="Discord Server Utama"><span class="social-platform">DISCORD / COMMUNITY</span><strong>Server komunitas</strong><span class="social-description">Ruang diskusi utama StograStore.</span><b>↗</b></a>
+        <a class="social-card" href="#" data-social-key="tiktok" data-social="TikTok Official"><span class="social-platform">TIKTOK / SHOWCASE</span><strong>Karya dan cuplikan</strong><span class="social-description">Konten komunitas dan showcase aset.</span><b>↗</b></a>
+        <a class="social-card" href="#" data-social-key="roblox" data-social="Grup Roblox Resmi"><span class="social-platform">ROBLOX / COMMUNITY</span><strong>Grup Roblox</strong><span class="social-description">Temukan pengalaman dan aktivitas bersama.</span><b>↗</b></a>
+      </div>
+      <div class="discord-widget" id="discordWidget" aria-live="polite">
+        <span class="live-dot"></span><span id="discordWidgetText">Memeriksa status server Discord…</span>
+        <a href="https://discord.gg/S9HUCpU5T6" data-social-key="discord">GABUNG SERVER <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#beranda">STOGRA<span>STORE</span></a>
+    <a href="bantuan.html">PUSAT BANTUAN</a>
+    <a href="admin.html">ADMIN</a>
+    <span>ROBLOX ASSET COMMUNITY</span>
+    <span>&copy; <span id="copyrightYear">2027</span> STOGRASTORE</span>
+  </footer>
+
+  <div class="modal-backdrop" id="loginModal" hidden>
+    <section class="product-modal login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal-close" type="button" data-close-login aria-label="Tutup">&times;</button>
+      <span class="modal-kicker">DISCORD OAUTH2</span>
+      <h2 id="loginTitle">LOGIN DISCORD</h2>
+      <p id="loginMessage">Login Discord belum disiapkan. Admin perlu mengatur Client ID, Client Secret, dan Redirect URI di file .env pada server.</p>
+      <button class="button button-red" type="button" data-close-login>MENGERTI</button>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <a class="security-pill" data-security-status href="bantuan.html" aria-live="polite"><span></span> SYSTEM MONITOR <b>ACTIVE</b></a>
+  <script src="js/loading.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
