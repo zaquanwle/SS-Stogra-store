@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Pusat bantuan kendala perangkat, jaringan, keamanan, dan website StograStore.">
+  <title>Pusat Bantuan | StograStore</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="utility-page">
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-hidden="false">
+    <div class="page-loader-content"><span class="page-loader-spinner" aria-hidden="true"></span><strong>STOGRA<span>STORE</span></strong><small>MENYIAPKAN WEBSITE</small></div>
+  </div>
+  <header class="utility-header">
+    <a class="brand" href="./" aria-label="StograStore beranda">
+      <span class="brand-wordmark">STOGRA<span>STORE</span><small>COMMUNITY SUPPORT</small></span>
+    </a>
+    <a class="utility-link" href="./">KEMBALI KE SITUS <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="utility-main">
+    <div class="eyebrow"><span></span> STOGRASTORE / SUPPORT</div>
+    <h1 class="utility-title">HELP &amp; <em>SECURITY.</em></h1>
+    <p class="utility-lead">Pemeriksaan otomatis mengecek koneksi browser dan layanan website. Pemeriksaan ini tidak memindai perangkat, antivirus, atau jaringan Wi-Fi Anda.</p>
+
+    <section class="health-panel" id="healthPanel" aria-live="polite">
+      <span class="health-indicator" id="healthIndicator"></span>
+      <div><strong id="healthTitle">Memeriksa status website…</strong><p id="healthMessage">Pemeriksaan hanya mencakup koneksi dan layanan website, bukan seluruh perangkat Anda.</p></div>
+      <button class="button button-outline" id="checkHealth" type="button">PERIKSA LAGI</button>
+    </section>
+
+    <div class="support-layout">
+      <section class="utility-panel support-guide" id="supportGuide">
+        <span class="card-index">PEMERIKSAAN OTOMATIS</span>
+        <h2 id="diagnosticTitle">Menyiapkan pemeriksaan</h2>
+        <p id="diagnosticDescription">Memeriksa koneksi browser, keamanan koneksi, dan respons server.</p>
+        <ol id="diagnosticSteps"></ol>
+        <a class="button button-outline" href="#" data-support-invite>HUBUNGI KOMUNITAS DI DISCORD <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+
+    <section class="utility-panel report-panel">
+      <span class="card-index">LAPORKAN KENDALA</span>
+      <h2>Kirim laporan ke tim StograStore</h2>
+      <p id="reportDescription">Laporan tersimpan di server untuk ditinjau admin. Jangan sertakan kata sandi, token, nomor identitas, atau data pribadi sensitif.</p>
+      <form id="reportForm" class="stack-form">
+        <label>Kategori
+          <select name="category" id="reportCategory" required>
+            <option value="website-down">WEBSITE TIDAK MENYALA</option>
+            <option value="broken-code">KODE / TAMPILAN RUSAK</option>
+            <option value="other">KENDALA LAINNYA</option>
+          </select>
+        </label>
+        <label>Jelaskan kendala<textarea name="message" rows="4" minlength="10" maxlength="2000" placeholder="Apa yang terjadi dan langkah yang sudah dicoba?" required></textarea></label>
+        <button class="button button-red" type="submit">KIRIM LAPORAN</button>
+        <p class="form-message" id="reportMessage" role="status" aria-live="polite"></p>
+      </form>
+      <div class="policy-links"><a href="#keamanan">KEAMANAN</a><a href="#privasi">PRIVASI</a><a href="status.html">STATUS WEBSITE</a></div>
+      <p class="support-disclaimer" id="keamanan">Untuk ancaman nyata, penyalahgunaan akun, atau keadaan darurat, gunakan fitur pelaporan resmi pada platform/perangkat terkait atau hubungi layanan setempat. StograStore bukan layanan darurat.</p>
+      <p class="support-disclaimer" id="privasi">Website tidak dapat memeriksa atau memperbaiki Wi-Fi/perangkat Anda secara otomatis. Tips ini bersifat panduan umum.</p>
+    </section>
+  </main>
+  <footer class="site-footer utility-footer">
+    <a class="footer-brand" href="./">STOGRA<span>STORE</span></a>
+    <a href="admin.html">ADMIN</a>
+    <a href="discord.html">DISCORD &amp; KEAMANAN</a>
+    <span>© <span id="copyrightYear">2027</span> STOGRASTORE</span>
+  </footer>
+  <a class="security-pill" data-security-status href="bantuan.html" aria-live="polite"><span></span> SYSTEM MONITOR <b>ACTIVE</b></a>
+  <script src="js/site-mode.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/loading.js" defer></script>
+  <script src="js/help.js" defer></script>
+</body>
+</html>

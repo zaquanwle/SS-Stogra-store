@@ -1,0 +1,9 @@
+name = "stograstore"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "./_site"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "stograstore"
+database_id = "226316d6-0c5d-4b57-8a2a-1ea66571200e"
+migrations_dir = "migrations"

@@ -13,10 +13,10 @@
     <div class="page-loader-content"><span class="page-loader-spinner" aria-hidden="true"></span><strong>STOGRA<span>STORE</span></strong><small>MENYIAPKAN WEBSITE</small></div>
   </div>
   <header class="utility-header">
-    <a class="brand" href="/" aria-label="StograStore beranda">
+    <a class="brand" href="./" aria-label="StograStore beranda">
       <span class="brand-wordmark">STOGRA<span>STORE</span><small>COMMUNITY SUPPORT</small></span>
     </a>
-    <a class="utility-link" href="/">KEMBALI KE SITUS <span aria-hidden="true">↗</span></a>
+    <a class="utility-link" href="./">KEMBALI KE SITUS <span aria-hidden="true">↗</span></a>
   </header>
   <main class="utility-main">
     <div class="eyebrow"><span></span> STOGRASTORE / SUPPORT</div>
@@ -42,7 +42,7 @@
     <section class="utility-panel report-panel">
       <span class="card-index">LAPORKAN KENDALA</span>
       <h2>Kirim laporan ke tim StograStore</h2>
-      <p>Laporan tersimpan di server untuk ditinjau admin. Jangan sertakan kata sandi, token, nomor identitas, atau data pribadi sensitif.</p>
+      <p id="reportDescription">Laporan tersimpan di server untuk ditinjau admin. Jangan sertakan kata sandi, token, nomor identitas, atau data pribadi sensitif.</p>
       <form id="reportForm" class="stack-form">
         <label>Kategori
           <select name="category" id="reportCategory" required>
@@ -61,12 +61,14 @@
     </section>
   </main>
   <footer class="site-footer utility-footer">
-    <a class="footer-brand" href="/">STOGRA<span>STORE</span></a>
+    <a class="footer-brand" href="./">STOGRA<span>STORE</span></a>
     <a href="admin.html">ADMIN</a>
     <a href="discord.html">DISCORD &amp; KEAMANAN</a>
     <span>© <span id="copyrightYear">2027</span> STOGRASTORE</span>
   </footer>
   <a class="security-pill" data-security-status href="bantuan.html" aria-live="polite"><span></span> SYSTEM MONITOR <b>ACTIVE</b></a>
+  <script src="js/site-mode.js" defer></script>
+  <script src="js/site.js" defer></script>
   <script src="js/loading.js" defer></script>
   <script src="js/help.js" defer></script>
 </body>

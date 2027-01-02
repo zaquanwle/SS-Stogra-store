@@ -7,12 +7,27 @@
     "start": "node server.js",
     "admin:setup": "node scripts/setup-admin.js",
     "discord:setup": "node scripts/setup-discord.js",
+    "cloudflare:build": "node scripts/prepare-cloudflare-pages.js",
+    "cloudflare:admin:setup": "node scripts/setup-cloudflare-admin.js",
+    "cloudflare:data:export": "node scripts/export-cloudflare-data.js",
+    "cloudflare:discord:register": "node scripts/register-cloudflare-commands.js",
+    "cloudflare:deploy": "wrangler pages deploy _site --project-name stograstore",
     "test": "node --test"
   },
   "dependencies": {
     "discord.js": "^14.21.0"
   },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  },
+  "overrides": {
+    "ws": "^8.23.4"
+  },
   "engines": {
     "node": ">=20"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261217.1": true
   }
 }

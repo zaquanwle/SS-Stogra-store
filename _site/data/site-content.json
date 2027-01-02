@@ -1,0 +1,54 @@
+{
+  "heroDescription": "Ruang komunitas untuk mengenal aset StograStore, berbagi ide, dan menemukan kolaborasi di dunia Roblox.",
+  "aboutTitle": "Ruang untuk ide dan aset Roblox.",
+  "aboutDescription": "StograStore berfokus pada aset Roblox Studio seperti map, system, model, seragam, kendaraan, dan GFX. Komunitas ini menjadi tempat berbagi informasi, ide, karya, serta perkembangan proyek.",
+  "collaborationName": "Abdi Negara Simulator",
+  "collaborationDescription": "Kolaborasi StograStore bersama Abdi Negara Simulator, termasuk pengembangan dan pembahasan seragam khusus untuk kebutuhan komunitas roleplay.",
+  "categories": [
+    {
+      "name": "maps-product",
+      "description": "Diskusi map roleplay, area club, dan lingkungan pemerintahan.",
+      "footer": "MAPS / ENVIRONMENT"
+    },
+    {
+      "name": "system-product",
+      "description": "Topik system overhead, JJS, HJS, GJS, dan fitur pendukung server.",
+      "footer": "SYSTEMS / SCRIPTING"
+    },
+    {
+      "name": "model-product",
+      "description": "Ruang diskusi model 3D dan objek pendukung pengalaman Roblox.",
+      "footer": "MODEL / PROPS"
+    },
+    {
+      "name": "uniforms",
+      "description": "Diskusi seragam TNI-POLRI dan karya seragam dari kolaborasi komunitas.",
+      "footer": "UNIFORMS / COMMUNITY"
+    },
+    {
+      "name": "vehicle",
+      "description": "Topik kendaraan Roblox, termasuk car dan tank untuk kebutuhan roleplay.",
+      "footer": "CAR / TANK"
+    },
+    {
+      "name": "discord-product",
+      "description": "Diskusi aset, struktur server, dan kebutuhan komunitas Discord.",
+      "footer": "DISCORD / COMMUNITY"
+    },
+    {
+      "name": "jasa-dev-komunitas",
+      "description": "Ruang informasi pengembangan teknis dan dukungan komunitas.",
+      "footer": "DEV / COMMUNITY"
+    },
+    {
+      "name": "gfx",
+      "description": "Inspirasi dan diskusi visual, thumbnail, banner, serta render.",
+      "footer": "GFX / DESIGN"
+    }
+  ],
+  "socialLinks": {
+    "discord": "https://discord.gg/S9HUCpU5T6",
+    "tiktok": "",
+    "roblox": ""
+  }
+}

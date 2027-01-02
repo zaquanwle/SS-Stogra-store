@@ -13,10 +13,10 @@
     <div class="page-loader-content"><span class="page-loader-spinner" aria-hidden="true"></span><strong>STOGRA<span>STORE</span></strong><small>MENYIAPKAN WEBSITE</small></div>
   </div>
   <header class="utility-header">
-    <a class="brand" href="/" aria-label="StograStore beranda">
+    <a class="brand" href="./" aria-label="StograStore beranda">
       <span class="brand-wordmark">STOGRA<span>STORE</span><small>ADMIN CONSOLE</small></span>
     </a>
-    <a class="utility-link" href="/">KEMBALI KE SITUS <span aria-hidden="true">↗</span></a>
+    <a class="utility-link" href="./">KEMBALI KE SITUS <span aria-hidden="true">↗</span></a>
   </header>
 
   <main class="utility-main admin-main">
@@ -33,6 +33,7 @@
         <button class="button button-red" type="submit">MASUK KE PANEL</button>
       </form>
       <p class="form-message" id="loginMessage" role="status" aria-live="polite"></p>
+      <p class="form-message is-error" id="adminBackendNotice" role="status" hidden>Panel admin tidak tersedia di GitHub Pages karena tidak menjalankan server. Jangan masukkan sandi di halaman statis ini.</p>
       <form id="adminLoginVerificationForm" class="stack-form admin-account-form" hidden>
         <p id="loginVerificationHint"></p>
         <label>Kode dari DM Discord<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required></label>
@@ -67,7 +68,7 @@
         <p id="discordConnectionMessage">Memeriksa widget komunitas dan konfigurasi login Discord.</p>
         <div class="admin-inline-actions">
           <a class="button button-outline" id="discordInviteLink" href="https://discord.gg/S9HUCpU5T6" target="_blank" rel="noopener noreferrer">BUKA SERVER DISCORD <span aria-hidden="true">↗</span></a>
-          <a class="button button-outline" id="discordOAuthLink" href="/auth/discord">HUBUNGKAN IDENTITAS DISCORD <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" id="discordOAuthLink" href="auth/discord">HUBUNGKAN IDENTITAS DISCORD <span aria-hidden="true">↗</span></a>
         </div>
       </section>
       <section class="utility-panel active-discord-users-panel">
@@ -125,7 +126,7 @@
 
       <section class="utility-panel admin-accounts-panel">
         <div class="utility-panel-heading"><div><span class="card-index">ADMIN ACCESS</span><h2>Kelola akun admin</h2></div></div>
-        <p>Nama akun dan sandi ditentukan di sini. Setiap akun dihubungkan ke Discord ID; bot mengirim kode verifikasi saat akun dibuat dan setiap kali login.</p>
+        <p>Nama akun dan sandi ditentukan di sini. Setiap akun dihubungkan ke Discord ID; bot mengirim kode verifikasi saat akun dibuat dan setiap kali login. Masukkan ID Discord akun yang Anda kendalikan dan izinkan DM dari bot. ID dapat disalin setelah Mode Pengembang Discord diaktifkan.</p>
         <form id="adminAccountForm" class="stack-form admin-account-form">
           <label>Nama akun Anda<input name="username" autocomplete="off" minlength="3" maxlength="40" pattern="[A-Za-z0-9._-]{3,40}" required></label>
           <label>Sandi akun Anda<input name="password" type="password" autocomplete="new-password" minlength="14" maxlength="256" required></label>
@@ -145,13 +146,15 @@
   </main>
 
   <footer class="site-footer utility-footer">
-    <a class="footer-brand" href="/">STOGRA<span>STORE</span></a>
+    <a class="footer-brand" href="./">STOGRA<span>STORE</span></a>
     <a href="bantuan.html">PUSAT BANTUAN</a>
     <a href="discord.html">DISCORD &amp; KEAMANAN</a>
     <span>© <span id="copyrightYear">2027</span> STOGRASTORE</span>
   </footer>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   <a class="security-pill" data-security-status href="#securityEventsPanel" aria-live="polite"><span></span> SYSTEM MONITOR <b>ACTIVE</b></a>
+  <script src="js/site-mode.js" defer></script>
+  <script src="js/site.js" defer></script>
   <script src="js/loading.js" defer></script>
   <script src="js/admin.js" defer></script>
 </body>

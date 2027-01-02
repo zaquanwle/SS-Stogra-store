@@ -13,10 +13,10 @@
     <div class="page-loader-content"><span class="page-loader-spinner" aria-hidden="true"></span><strong>STOGRA<span>STORE</span></strong><small>MENYIAPKAN WEBSITE</small></div>
   </div>
   <header class="utility-header">
-    <a class="brand" href="/" aria-label="StograStore beranda">
+    <a class="brand" href="./" aria-label="StograStore beranda">
       <span class="brand-wordmark">STOGRA<span>STORE</span><small>DISCORD &amp; WEB SECURITY</small></span>
     </a>
-    <a class="utility-link" href="/">KEMBALI KE SITUS <span aria-hidden="true">↗</span></a>
+    <a class="utility-link" href="./">KEMBALI KE SITUS <span aria-hidden="true">↗</span></a>
   </header>
 
   <main class="utility-main discord-main">
@@ -37,8 +37,8 @@
       </div>
       <div class="discord-page-actions">
         <a class="button button-red" href="#" data-discord-invite>GABUNG SERVER DISCORD <span aria-hidden="true">↗</span></a>
-        <a class="button button-outline" href="/bantuan.html">PUSAT BANTUAN</a>
-        <a class="button button-outline" href="/admin.html">PANEL ADMIN</a>
+        <a class="button button-outline" href="bantuan.html">PUSAT BANTUAN</a>
+        <a class="button button-outline" href="admin.html">PANEL ADMIN</a>
       </div>
     </section>
 
@@ -46,7 +46,7 @@
       <span class="card-index">WEB SECURITY MONITOR</span>
       <h2>Pemantauan layanan website</h2>
       <p id="securityMonitorMessage">Monitor mencatat gangguan layanan dan pola permintaan mencurigakan untuk ditinjau admin.</p>
-      <ul class="security-scope-list">
+      <ul class="security-scope-list" id="securityScopeList">
         <li>Status respons server dan mode darurat yang diatur admin.</li>
         <li>Permintaan mencurigakan, pembatasan akses, dan percobaan login admin berulang.</li>
         <li>Peringatan dapat diteruskan ke channel admin privat Discord setelah bot dikonfigurasi.</li>
@@ -54,10 +54,26 @@
       <p class="security-disclaimer">Website tidak dapat memindai perangkat, antivirus, file, akun Gmail, atau jaringan Wi-Fi pengunjung. Jangan pernah mengirim kode verifikasi/OTP, sandi, atau token melalui bot/Discord.</p>
     </section>
 
+    <section class="security-coming-soon" aria-labelledby="securityComingSoonTitle">
+      <div class="security-coming-soon-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <path d="M24 4 40 10v12c0 10-6.8 17.2-16 22C14.8 39.2 8 32 8 22V10l16-6Z" />
+          <path d="m17 24 4.5 4.5L31 19" />
+        </svg>
+      </div>
+      <span class="security-coming-soon-badge"><span></span> COMING SOON</span>
+      <span class="card-index">PENGEMBANGAN FITUR</span>
+      <h2 id="securityComingSoonTitle">Sistem Keamanan Lanjutan</h2>
+      <p>Fitur keamanan tambahan masih dalam proses pengembangan. Monitor dasar di atas tetap berjalan sesuai status layanan.</p>
+      <button class="button security-coming-soon-button" type="button" disabled aria-describedby="securityComingSoonTitle">
+        FITUR DALAM PROSES
+      </button>
+    </section>
+
     <section class="utility-panel">
       <span class="card-index">DISCORD COMMANDS</span>
       <h2>Gunakan bot di server StograStore</h2>
-      <p>Setelah pengelola menghubungkan bot dan mendaftarkan perintah, anggota dapat memakai perintah berikut di server resmi:</p>
+      <p id="discordCommandsDescription">Setelah pengelola menghubungkan bot dan mendaftarkan perintah, anggota dapat memakai perintah berikut di server resmi:</p>
       <div class="discord-command-list">
         <div><code>/stogra status</code><span>Melihat status website dan bot.</span></div>
         <div><code>/stogra bantuan</code><span>Membuka pusat bantuan dan halaman status.</span></div>
@@ -73,13 +89,15 @@
   </main>
 
   <footer class="site-footer utility-footer">
-    <a class="footer-brand" href="/">STOGRA<span>STORE</span></a>
-    <a href="/bantuan.html">PUSAT BANTUAN</a>
-    <a href="/admin.html">ADMIN</a>
+    <a class="footer-brand" href="./">STOGRA<span>STORE</span></a>
+    <a href="bantuan.html">PUSAT BANTUAN</a>
+    <a href="admin.html">ADMIN</a>
     <span>© <span id="copyrightYear">2027</span> STOGRASTORE</span>
   </footer>
-  <a class="security-pill" data-security-status href="/bantuan.html" aria-live="polite"><span></span> SYSTEM MONITOR <b>ACTIVE</b></a>
-  <script src="/js/loading.js" defer></script>
-  <script src="/js/discord.js" defer></script>
+  <a class="security-pill" data-security-status href="bantuan.html" aria-live="polite"><span></span> SYSTEM MONITOR <b>ACTIVE</b></a>
+  <script src="js/site-mode.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/loading.js" defer></script>
+  <script src="js/discord.js" defer></script>
 </body>
 </html>
